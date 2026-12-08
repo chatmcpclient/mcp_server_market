@@ -64,6 +64,19 @@
                 "@yolfi/agent",
                 "mcp"
             ]
+        },
+        "floo": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-remote",
+                "https://api.getfloo.com/mcp",
+                "--header",
+                "Authorization:Bearer ${FLOO_KEY}"
+            ],
+            "env": {
+                "FLOO_KEY": "<YOUR_FLOO_KEY>"
+            }
         }
     }
 }
