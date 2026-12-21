@@ -64,6 +64,14 @@
                 "@yolfi/agent",
                 "mcp"
             ]
+        },
+        "securepayapi-docs": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "securepayapi",
+                "mcp"
+            ]
         }
     }
 }
